@@ -10,13 +10,22 @@ File Splitter is a command line tool to split the specified file, by specifying 
 FileSplitter <source-file-path>
 ```
 
+Or, drag and drop the source file on Explorer.
+
 Sample:
 ```
-FileSplitter C:\Temp\Abc.iso
+FileSplitter C:\Temp\abc.iso
 ```
 
-Or, drag and drop the source file on Explorer.
+So, the files abc.iso.000, abc.iso.001, abc.iso.002, ... are generated.
 
 #### How to join split files
 
+```
+copy /b abc.iso.000 + abc.iso.001 + abc.iso.002 abc.iso
+```
 
+or
+```
+copy /b abc.iso.* abc.iso
+```
