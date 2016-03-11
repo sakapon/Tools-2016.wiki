@@ -35,7 +35,7 @@ Parameters can be specified on FileSplitter.exe.config.
 
 * **MaxSizeInMegabyte** The maximum size of split files, in MB. 1024 represents 1 GB.
 
-```
+```xml
     <applicationSettings>
         <FileSplitter.Properties.Settings>
             <setting name="MaxSizeInMegabyte" serializeAs="String">
