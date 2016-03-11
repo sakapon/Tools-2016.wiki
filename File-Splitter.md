@@ -33,7 +33,7 @@ copy /b abc.iso.* abc.iso
 ### Settings
 Parameters can be specified on FileSplitter.exe.config.
 
-* **MaxSizeInMegabyte** The maximum size of split files.
+* **MaxSizeInMegabyte** The maximum size of split files, in megabyte. 1024 represents 1 GB.
 
 ```
     <applicationSettings>
