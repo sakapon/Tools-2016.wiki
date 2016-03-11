@@ -29,3 +29,18 @@ or
 ```
 copy /b abc.iso.* abc.iso
 ```
+
+### Settings
+Parameters can be specified on FileSplitter.exe.config.
+
+* **MaxSizeInMegabyte** The maximum size of split files.
+
+```
+    <applicationSettings>
+        <FileSplitter.Properties.Settings>
+            <setting name="MaxSizeInMegabyte" serializeAs="String">
+                <value>1024</value>
+            </setting>
+        </FileSplitter.Properties.Settings>
+    </applicationSettings>
+```
